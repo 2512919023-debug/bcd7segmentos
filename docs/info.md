@@ -13,8 +13,8 @@ bcd a 7 segmentos, this proyect, this proyect is a design of a 4-bit binary numb
 
 ## How to test
 
-bcd a 7 segmentos
+A truth table is used to confirm the outputs of 0-9.
 
 ## External hardware
 
-bcd a 7 segmentos
+It can be used with a speaker.
